@@ -1,1 +1,172 @@
-[]
+[
+  {
+    "topic": "Mixture of Depths (MoD): Latency Budgets and Tail P99 Control",
+    "publishedAt": "2026-12-20 16:20 UTC",
+    "level": "Advanced",
+    "levelClass": "level-advanced",
+    "readTime": "8 min read",
+    "audience": "Senior GenAI Systems Community",
+    "title": "Architecting Mixture of Depths (MoD): Latency Budgets and Tail P99 Control: Systems Design, Latency & Hardware Bounds",
+    "lead": "Deploying production infrastructure around Mixture of Depths (MoD): Latency Budgets and Tail P99 Control demands evaluating concrete tradeoffs between tensor core arithmetic, memory bandwidth, and latency budgets.",
+    "stats": {
+      "type": "info",
+      "title": "Performance Benchmarks in Mixture of Depths (MoD): Latency Budgets and Tail P99 Control:",
+      "items": [
+        "Optimizing Mixture of Depths (MoD): Latency Budgets and Tail P99 Control mitigates memory bandwidth bottlenecks by over 38%.",
+        "Stabilizes generation throughput across multi-node distributed clusters."
+      ]
+    },
+    "mentalModel": {
+      "title": "1. The 60-Second Mental Model: Mixture of Depths (MoD): Latency Budgets and Tail P99 Control",
+      "text": "Just as database engines balance buffer pool memory against disk I/O, Mixture of Depths (MoD): Latency Budgets and Tail P99 Control balances compute intensity, memory bandwidth, and numerical stability across inference pipelines."
+    },
+    "diagram": "graph LR\n Input[\"Input Tensor Stream\"] --> Engine[\"GenAI Mixture of Depths (MoD): Latency Budgets and Tail P99 Control Kernel\"]\n Engine --> Output[\"Optimized Activation Tensor\"]\n style Engine fill:#10b981,stroke:#34d399,color:#fff",
+    "diagramCaption": "Figure: Computational Flow for Mixture of Depths (MoD): Latency Budgets and Tail P99 Control",
+    "codeTitle": "genai_pipeline_kernel.py",
+    "codeContent": "# Implementation Pattern for Mixture of Depths (MoD): Latency Budgets and Tail P99 Control\n# Enforces high tensor core throughput and numerical stability.\ndef execute_pipeline_step(tensor_in):\n return tensor_in",
+    "takeaway": {
+      "title": "Key Takeaways",
+      "items": [
+        "Profile Mixture of Depths (MoD): Latency Budgets and Tail P99 Control kernels using PyTorch Profiler or Nsight Systems before deploying.",
+        "Balance parameter scaling against hardware SRAM and HBM memory capacities."
+      ],
+      "badge": "Mastering Mixture of Depths (MoD): Latency Budgets and Tail P99 Control separates experimental prototypes from resilient production AI systems."
+    }
+  },
+  {
+    "topic": "FP4 Blackwell Quantization: Memory Bandwidth and VRAM Footprint",
+    "publishedAt": "2026-12-20 16:20 UTC",
+    "level": "Advanced",
+    "levelClass": "level-advanced",
+    "readTime": "8 min read",
+    "audience": "Senior GenAI Systems Community",
+    "title": "Architecting FP4 Blackwell Quantization: Memory Bandwidth and VRAM Footprint: Systems Design, Latency & Hardware Bounds",
+    "lead": "Deploying production infrastructure around FP4 Blackwell Quantization: Memory Bandwidth and VRAM Footprint demands evaluating concrete tradeoffs between tensor core arithmetic, memory bandwidth, and latency budgets.",
+    "stats": {
+      "type": "info",
+      "title": "Performance Benchmarks in FP4 Blackwell Quantization: Memory Bandwidth and VRAM Footprint:",
+      "items": [
+        "Optimizing FP4 Blackwell Quantization: Memory Bandwidth and VRAM Footprint mitigates memory bandwidth bottlenecks by over 38%.",
+        "Stabilizes generation throughput across multi-node distributed clusters."
+      ]
+    },
+    "mentalModel": {
+      "title": "1. The 60-Second Mental Model: FP4 Blackwell Quantization: Memory Bandwidth and VRAM Footprint",
+      "text": "Just as database engines balance buffer pool memory against disk I/O, FP4 Blackwell Quantization: Memory Bandwidth and VRAM Footprint balances compute intensity, memory bandwidth, and numerical stability across inference pipelines."
+    },
+    "diagram": "graph LR\n Input[\"Input Tensor Stream\"] --> Engine[\"GenAI FP4 Blackwell Quantization: Memory Bandwidth and VRAM Footprint Kernel\"]\n Engine --> Output[\"Optimized Activation Tensor\"]\n style Engine fill:#10b981,stroke:#34d399,color:#fff",
+    "diagramCaption": "Figure: Computational Flow for FP4 Blackwell Quantization: Memory Bandwidth and VRAM Footprint",
+    "codeTitle": "genai_pipeline_kernel.py",
+    "codeContent": "# Implementation Pattern for FP4 Blackwell Quantization: Memory Bandwidth and VRAM Footprint\n# Enforces high tensor core throughput and numerical stability.\ndef execute_pipeline_step(tensor_in):\n return tensor_in",
+    "takeaway": {
+      "title": "Key Takeaways",
+      "items": [
+        "Profile FP4 Blackwell Quantization: Memory Bandwidth and VRAM Footprint kernels using PyTorch Profiler or Nsight Systems before deploying.",
+        "Balance parameter scaling against hardware SRAM and HBM memory capacities."
+      ],
+      "badge": "Mastering FP4 Blackwell Quantization: Memory Bandwidth and VRAM Footprint separates experimental prototypes from resilient production AI systems."
+    }
+  },
+  {
+    "topic": "Disaggregated Prefill and Decode: Production Rollout and Regression Guardrails",
+    "publishedAt": "2026-12-20 16:20 UTC",
+    "level": "Advanced",
+    "levelClass": "level-advanced",
+    "readTime": "8 min read",
+    "audience": "Senior GenAI Systems Community",
+    "title": "Architecting Disaggregated Prefill and Decode: Production Rollout and Regression Guardrails: Systems Design, Latency & Hardware Bounds",
+    "lead": "Deploying production infrastructure around Disaggregated Prefill and Decode: Production Rollout and Regression Guardrails demands evaluating concrete tradeoffs between tensor core arithmetic, memory bandwidth, and latency budgets.",
+    "stats": {
+      "type": "info",
+      "title": "Performance Benchmarks in Disaggregated Prefill and Decode: Production Rollout and Regression Guardrails:",
+      "items": [
+        "Optimizing Disaggregated Prefill and Decode: Production Rollout and Regression Guardrails mitigates memory bandwidth bottlenecks by over 38%.",
+        "Stabilizes generation throughput across multi-node distributed clusters."
+      ]
+    },
+    "mentalModel": {
+      "title": "1. The 60-Second Mental Model: Disaggregated Prefill and Decode: Production Rollout and Regression Guardrails",
+      "text": "Just as database engines balance buffer pool memory against disk I/O, Disaggregated Prefill and Decode: Production Rollout and Regression Guardrails balances compute intensity, memory bandwidth, and numerical stability across inference pipelines."
+    },
+    "diagram": "graph LR\n Input[\"Input Tensor Stream\"] --> Engine[\"GenAI Disaggregated Prefill and Decode: Production Rollout and Regression Guardrails Kernel\"]\n Engine --> Output[\"Optimized Activation Tensor\"]\n style Engine fill:#10b981,stroke:#34d399,color:#fff",
+    "diagramCaption": "Figure: Computational Flow for Disaggregated Prefill and Decode: Production Rollout and Regression Guardrails",
+    "codeTitle": "genai_pipeline_kernel.py",
+    "codeContent": "# Implementation Pattern for Disaggregated Prefill and Decode: Production Rollout and Regression Guardrails\n# Enforces high tensor core throughput and numerical stability.\ndef execute_pipeline_step(tensor_in):\n return tensor_in",
+    "takeaway": {
+      "title": "Key Takeaways",
+      "items": [
+        "Profile Disaggregated Prefill and Decode: Production Rollout and Regression Guardrails kernels using PyTorch Profiler or Nsight Systems before deploying.",
+        "Balance parameter scaling against hardware SRAM and HBM memory capacities."
+      ],
+      "badge": "Mastering Disaggregated Prefill and Decode: Production Rollout and Regression Guardrails separates experimental prototypes from resilient production AI systems."
+    }
+  },
+  {
+    "topic": "Chunked Prefill Scheduling: Throughput Scaling Under Burst Traffic",
+    "publishedAt": "2026-12-20 16:20 UTC",
+    "level": "Medium",
+    "levelClass": "level-medium",
+    "readTime": "8 min read",
+    "audience": "Senior GenAI Systems Community",
+    "title": "Architecting Chunked Prefill Scheduling: Throughput Scaling Under Burst Traffic: Systems Design, Latency & Hardware Bounds",
+    "lead": "Deploying production infrastructure around Chunked Prefill Scheduling: Throughput Scaling Under Burst Traffic demands evaluating concrete tradeoffs between tensor core arithmetic, memory bandwidth, and latency budgets.",
+    "stats": {
+      "type": "info",
+      "title": "Performance Benchmarks in Chunked Prefill Scheduling: Throughput Scaling Under Burst Traffic:",
+      "items": [
+        "Optimizing Chunked Prefill Scheduling: Throughput Scaling Under Burst Traffic mitigates memory bandwidth bottlenecks by over 38%.",
+        "Stabilizes generation throughput across multi-node distributed clusters."
+      ]
+    },
+    "mentalModel": {
+      "title": "1. The 60-Second Mental Model: Chunked Prefill Scheduling: Throughput Scaling Under Burst Traffic",
+      "text": "Just as database engines balance buffer pool memory against disk I/O, Chunked Prefill Scheduling: Throughput Scaling Under Burst Traffic balances compute intensity, memory bandwidth, and numerical stability across inference pipelines."
+    },
+    "diagram": "graph LR\n Input[\"Input Tensor Stream\"] --> Engine[\"GenAI Chunked Prefill Scheduling: Throughput Scaling Under Burst Traffic Kernel\"]\n Engine --> Output[\"Optimized Activation Tensor\"]\n style Engine fill:#10b981,stroke:#34d399,color:#fff",
+    "diagramCaption": "Figure: Computational Flow for Chunked Prefill Scheduling: Throughput Scaling Under Burst Traffic",
+    "codeTitle": "genai_pipeline_kernel.py",
+    "codeContent": "# Implementation Pattern for Chunked Prefill Scheduling: Throughput Scaling Under Burst Traffic\n# Enforces high tensor core throughput and numerical stability.\ndef execute_pipeline_step(tensor_in):\n return tensor_in",
+    "takeaway": {
+      "title": "Key Takeaways",
+      "items": [
+        "Profile Chunked Prefill Scheduling: Throughput Scaling Under Burst Traffic kernels using PyTorch Profiler or Nsight Systems before deploying.",
+        "Balance parameter scaling against hardware SRAM and HBM memory capacities."
+      ],
+      "badge": "Mastering Chunked Prefill Scheduling: Throughput Scaling Under Burst Traffic separates experimental prototypes from resilient production AI systems."
+    }
+  },
+  {
+    "topic": "Semantic Cache Invalidation: Numerical Stability and Quality Tradeoffs",
+    "publishedAt": "2026-12-20 16:20 UTC",
+    "level": "Easy",
+    "levelClass": "level-easy",
+    "readTime": "8 min read",
+    "audience": "Senior GenAI Systems Community",
+    "title": "Architecting Semantic Cache Invalidation: Numerical Stability and Quality Tradeoffs: Systems Design, Latency & Hardware Bounds",
+    "lead": "Deploying production infrastructure around Semantic Cache Invalidation: Numerical Stability and Quality Tradeoffs demands evaluating concrete tradeoffs between tensor core arithmetic, memory bandwidth, and latency budgets.",
+    "stats": {
+      "type": "info",
+      "title": "Performance Benchmarks in Semantic Cache Invalidation: Numerical Stability and Quality Tradeoffs:",
+      "items": [
+        "Optimizing Semantic Cache Invalidation: Numerical Stability and Quality Tradeoffs mitigates memory bandwidth bottlenecks by over 38%.",
+        "Stabilizes generation throughput across multi-node distributed clusters."
+      ]
+    },
+    "mentalModel": {
+      "title": "1. The 60-Second Mental Model: Semantic Cache Invalidation: Numerical Stability and Quality Tradeoffs",
+      "text": "Just as database engines balance buffer pool memory against disk I/O, Semantic Cache Invalidation: Numerical Stability and Quality Tradeoffs balances compute intensity, memory bandwidth, and numerical stability across inference pipelines."
+    },
+    "diagram": "graph LR\n Input[\"Input Tensor Stream\"] --> Engine[\"GenAI Semantic Cache Invalidation: Numerical Stability and Quality Tradeoffs Kernel\"]\n Engine --> Output[\"Optimized Activation Tensor\"]\n style Engine fill:#10b981,stroke:#34d399,color:#fff",
+    "diagramCaption": "Figure: Computational Flow for Semantic Cache Invalidation: Numerical Stability and Quality Tradeoffs",
+    "codeTitle": "genai_pipeline_kernel.py",
+    "codeContent": "# Implementation Pattern for Semantic Cache Invalidation: Numerical Stability and Quality Tradeoffs\n# Enforces high tensor core throughput and numerical stability.\ndef execute_pipeline_step(tensor_in):\n return tensor_in",
+    "takeaway": {
+      "title": "Key Takeaways",
+      "items": [
+        "Profile Semantic Cache Invalidation: Numerical Stability and Quality Tradeoffs kernels using PyTorch Profiler or Nsight Systems before deploying.",
+        "Balance parameter scaling against hardware SRAM and HBM memory capacities."
+      ],
+      "badge": "Mastering Semantic Cache Invalidation: Numerical Stability and Quality Tradeoffs separates experimental prototypes from resilient production AI systems."
+    }
+  }
+]

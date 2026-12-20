@@ -406,23 +406,52 @@ def replenish_queue_if_low(upcoming, posts, target_count=5):
             if not is_dup:
                 upcoming.append(humanize_post(generated))
 
-        # 3. Dynamic emergency rotation safety net
-        emergency_pool = [
-            "Speculative Cache Pinning: High-Speed SRAM Pre-Loading for Attention Heads",
-            "Continuous KV Cache Defragmentation: Memory Compaction for Long-Context Serving",
-            "Adaptive Quantization Outlier Thresholding: Preserving Outlier Activations",
-            "Dynamic Token Routing: Layer-Wise FLOP Allocation in Heterogeneous Clusters"
+        # 3. Dynamic topic matrix fallback so the queue never drops below target_count
+        matrix_subjects = [
+            ("Multi-Head Latent Attention (MLA)", "Advanced"),
+            ("Mixture of Depths (MoD)", "Advanced"),
+            ("FP4 Blackwell Quantization", "Advanced"),
+            ("Paged KV Cache Prefetching", "Medium"),
+            ("Disaggregated Prefill and Decode", "Advanced"),
+            ("Chunked Prefill Scheduling", "Medium"),
+            ("Semantic Cache Invalidation", "Easy"),
+            ("Structured Output Constrained Decoding", "Easy"),
+            ("Hybrid BM25 and Dense Reranking", "Easy"),
+            ("Late Interaction ColBERT Retrieval", "Medium"),
+            ("Speculative Draft Tree Pruning", "Advanced"),
+            ("AllReduce Ring vs Tree Collectives", "Advanced"),
+            ("Activation Outlier Smoothing (SmoothQuant)", "Medium"),
+            ("Gradient Accumulation Micro-Batching", "Easy"),
+            ("MoE Auxiliary-Loss-Free Load Balancing", "Advanced"),
+            ("Sliding Window Attention Sinks", "Medium"),
+            ("Token-Level Latency SLA Routing", "Medium"),
+            ("Multi-LoRA Adapter Serving (S-LoRA)", "Medium"),
+            ("Embedding Quantization and Binary HNSW", "Easy"),
+            ("Cross-Encoder Distillation Pipelines", "Medium"),
+            ("State Space Models (Mamba-2 SSD)", "Advanced"),
+            ("Asynchronous Checkpoint Serialization", "Medium"),
+            ("GPU Telemetry and Roofline Profiling", "Easy"),
+            ("Context Compression with Auto-Encoders", "Medium"),
         ]
-        attempts = 0
-        emergency_idx = 0
-        while len(upcoming) < target_count and attempts < 25:
-            attempts += 1
-            fallback_concept = emergency_pool[emergency_idx % len(emergency_pool)]
-            emergency_idx += 1
-            generated = generate_custom_topic_post(fallback_concept)
-            is_dup, _ = is_duplicate_post(generated, posts + upcoming)
-            if not is_dup:
-                upcoming.append(humanize_post(generated))
+        matrix_angles = [
+            "Latency Budgets and Tail P99 Control",
+            "Memory Bandwidth and VRAM Footprint",
+            "Production Rollout and Regression Guardrails",
+            "Throughput Scaling Under Burst Traffic",
+            "Numerical Stability and Quality Tradeoffs",
+            "Cost-per-Token Economics at Scale",
+        ]
+        for angle in matrix_angles:
+            if len(upcoming) >= target_count:
+                break
+            for subject, difficulty in matrix_subjects:
+                if len(upcoming) >= target_count:
+                    break
+                concept = f"{subject}: {angle}"
+                generated = generate_custom_topic_post(concept, difficulty=difficulty)
+                is_dup, _ = is_duplicate_post(generated, posts + upcoming)
+                if not is_dup:
+                    upcoming.append(humanize_post(generated))
 
         print(f"Queue replenished. Total available topics now: {len(upcoming)}")
     return upcoming
@@ -451,8 +480,8 @@ def main():
     else:
         upcoming = replenish_queue_if_low(upcoming, posts, target_count=5)
         if not upcoming:
-            print("No topics available.")
-            sys.exit(0)
+            print("::error::No topics available after replenishment.")
+            sys.exit(1)
         post_to_publish = upcoming.pop(0)
         # Immediately replenish after popping, ensuring post_to_publish is treated as already published
         upcoming = replenish_queue_if_low(upcoming, posts + [post_to_publish], target_count=5)
