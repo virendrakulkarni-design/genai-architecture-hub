@@ -187,6 +187,99 @@ function showToast(msg) {
   }, 3200);
 }
 
+function openAddArticleModal() {
+  const modal = document.getElementById('addArticleModal');
+  if (modal) {
+    modal.style.display = 'flex';
+    document.getElementById('manualTitle')?.focus();
+  }
+}
+
+function closeAddArticleModal() {
+  const modal = document.getElementById('addArticleModal');
+  if (modal) modal.style.display = 'none';
+}
+
+function submitManualArticle(openPublishAfter) {
+  const form = document.getElementById('addArticleForm');
+  const titleEl = document.getElementById('manualTitle');
+  const leadEl = document.getElementById('manualLead');
+  const title = (titleEl?.value || '').trim();
+  const lead = (leadEl?.value || '').trim();
+
+  if (!title || !lead) {
+    form?.reportValidity();
+    return;
+  }
+
+  const level = document.getElementById('manualLevel')?.value || 'Medium';
+  const readTime = (document.getElementById('manualReadTime')?.value || '').trim() || '8 min read';
+  const audience = (document.getElementById('manualAudience')?.value || '').trim() || 'Enterprise GenAI Systems Engineers and Architects';
+  const statsType = document.getElementById('manualStatsType')?.value || 'info';
+  const statsTitle = (document.getElementById('manualStatsTitle')?.value || '').trim() || 'Key Production Metrics:';
+  const statsRaw = (document.getElementById('manualStatsItems')?.value || '').trim();
+  const statsItems = statsRaw ? statsRaw.split('\n').map(s => s.trim()).filter(Boolean) : [lead];
+  const mentalTitle = (document.getElementById('manualMentalTitle')?.value || '').trim() || '1. The 60-Second Mental Model';
+  const mentalText = ((document.getElementById('manualMentalText')?.value || '').trim() || lead).replace(/\n/g, '<br>');
+  const diagram = (document.getElementById('manualDiagram')?.value || '').trim() ||
+    `graph LR\n    Input["Input"] --> Core["${title.replace(/"/g, "'").slice(0, 48)}"]\n    Core --> Output["Production Output"]\n    style Core fill:#1e3a8a,stroke:#60a5fa,color:#fff`;
+  const diagramCaption = (document.getElementById('manualDiagramCaption')?.value || '').trim() || `Figure: ${title}`;
+  const codeTitle = (document.getElementById('manualCodeTitle')?.value || '').trim() || 'example.py';
+  const codeContent = (document.getElementById('manualCode')?.value || '').trim() || `# Reference implementation for ${title}\ndef run(input_data):\n    return input_data`;
+  const takeawaysRaw = (document.getElementById('manualTakeaways')?.value || '').trim();
+  const takeawayItems = takeawaysRaw ? takeawaysRaw.split('\n').map(s => s.trim()).filter(Boolean) : [lead];
+  const badge = (document.getElementById('manualBadge')?.value || '').trim() || 'Measure latency, memory, and quality before rolling out to production.';
+
+  const draftId = `draft-${Date.now()}`;
+  const newDraft = {
+    id: draftId,
+    draft: true,
+    topic: title,
+    level,
+    levelClass: `level-${level.toLowerCase()}`,
+    readTime,
+    audience,
+    title,
+    lead,
+    stats: { type: statsType, title: statsTitle, items: statsItems },
+    mentalModel: { title: mentalTitle, text: mentalText },
+    diagram,
+    diagramCaption,
+    codeTitle,
+    codeContent,
+    takeaway: { title: 'Key Takeaways', items: takeawayItems, badge },
+    publishedAt: 'DRAFT'
+  };
+
+  try {
+    const drafts = JSON.parse(localStorage.getItem('genai_hub_drafts') || '[]');
+    drafts.push(newDraft);
+    localStorage.setItem('genai_hub_drafts', JSON.stringify(drafts));
+  } catch {}
+
+  allPosts.push(newDraft);
+  currentIndex = allPosts.length - 1;
+
+  updateDraftFilterVisibility();
+  const dropdown = document.getElementById('postDropdown');
+  if (dropdown) {
+    dropdown.innerHTML = allPosts.map((p, idx) =>
+      `<option value="${idx}">#${idx + 1} [${escapeHtml(p.level || 'Medium')}]: ${escapeHtml(p.title)}</option>`
+    ).join('');
+  }
+  filterSidebar();
+  renderMobilePills();
+  showPost(currentIndex, true);
+
+  form?.reset();
+  closeAddArticleModal();
+  showToast('Saved manual article as draft');
+
+  if (openPublishAfter) {
+    openPublishModal(draftId);
+  }
+}
+
 let currentPublishPostId = null;
 
 function openPublishModal(postId) {

@@ -36,6 +36,7 @@
           <img class="visitor-counter-img" alt="Impressions Counter" style="display: none;" />
         </div>
         <span class="curator-tag">Automated Pipeline • 3 Dispatches Daily</span>
+        <button id="addArticleBtn" class="btn-secondary" onclick="openAddArticleModal()" title="Manually write and publish a new article">+ Add Article</button>
         <button id="themeToggle" class="btn-secondary" title="Toggle Light/Dark Theme">Toggle Theme</button>
       </div>
     </div>
@@ -131,6 +132,114 @@
       </div>
     </div>
   </footer>
+
+  <!-- Add Article Manually Modal Dialog -->
+  <div id="addArticleModal" class="modal-backdrop" style="display:none" role="dialog" aria-modal="true" aria-labelledby="addArticleModalTitle">
+    <div class="modal-card modal-card-wide">
+      <div class="modal-header">
+        <h3 id="addArticleModalTitle" style="margin:0;font-size:16px;font-weight:600">Add New Article Manually</h3>
+        <button class="modal-close-btn" onclick="closeAddArticleModal()" title="Close">&times;</button>
+      </div>
+      <form id="addArticleForm" class="modal-body manual-article-form" onsubmit="event.preventDefault(); submitManualArticle(false);">
+        <div class="form-field">
+          <label for="manualTitle">Title *</label>
+          <input type="text" id="manualTitle" class="sidebar-input" required placeholder="e.g. Disaggregated Prefill and Decode Serving at Scale" />
+        </div>
+
+        <div class="form-row-3">
+          <div class="form-field">
+            <label for="manualLevel">Difficulty *</label>
+            <select id="manualLevel" class="sidebar-input">
+              <option value="Easy">Easy</option>
+              <option value="Medium" selected>Medium</option>
+              <option value="Advanced">Advanced</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="manualReadTime">Read Time</label>
+            <input type="text" id="manualReadTime" class="sidebar-input" value="8 min read" placeholder="8 min read" />
+          </div>
+          <div class="form-field">
+            <label for="manualAudience">Audience</label>
+            <input type="text" id="manualAudience" class="sidebar-input" value="Enterprise GenAI Systems Engineers and Architects" />
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="manualLead">Summary / Lead *</label>
+          <textarea id="manualLead" class="sidebar-input" rows="3" required placeholder="One-paragraph overview explaining the problem and architectural approach."></textarea>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-field">
+            <label for="manualStatsTitle">Benchmarks / Stats Heading</label>
+            <input type="text" id="manualStatsTitle" class="sidebar-input" placeholder="Key Production Metrics:" />
+          </div>
+          <div class="form-field">
+            <label for="manualStatsType">Callout Style</label>
+            <select id="manualStatsType" class="sidebar-input">
+              <option value="info" selected>Info</option>
+              <option value="success">Success / Benchmark</option>
+              <option value="warning">Warning</option>
+              <option value="danger">Critical Impact</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="manualStatsItems">Stats / Metrics (one per line)</label>
+          <textarea id="manualStatsItems" class="sidebar-input" rows="2" placeholder="Reduces tail P99 latency by 40% under burst traffic."></textarea>
+        </div>
+
+        <div class="form-field">
+          <label for="manualMentalTitle">Mental Model Heading</label>
+          <input type="text" id="manualMentalTitle" class="sidebar-input" placeholder="1. The 60-Second Mental Model" />
+        </div>
+
+        <div class="form-field">
+          <label for="manualMentalText">Mental Model Explanation</label>
+          <textarea id="manualMentalText" class="sidebar-input" rows="3" placeholder="Explain the core intuition clearly in plain language."></textarea>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-field">
+            <label for="manualDiagram">Mermaid Diagram (optional)</label>
+            <textarea id="manualDiagram" class="sidebar-input mono-input" rows="3" placeholder="graph LR&#10;    A[&quot;Input&quot;] --> B[&quot;Core Component&quot;]&#10;    B --> C[&quot;Output&quot;]"></textarea>
+          </div>
+          <div class="form-field">
+            <label for="manualCode">Code Snippet (optional)</label>
+            <textarea id="manualCode" class="sidebar-input mono-input" rows="3" placeholder="def run(x):&#10;    return x"></textarea>
+          </div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-field">
+            <label for="manualDiagramCaption">Diagram Caption</label>
+            <input type="text" id="manualDiagramCaption" class="sidebar-input" placeholder="Figure: Architecture Overview" />
+          </div>
+          <div class="form-field">
+            <label for="manualCodeTitle">Code Filename</label>
+            <input type="text" id="manualCodeTitle" class="sidebar-input" placeholder="example.py" />
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="manualTakeaways">Key Takeaways (one per line)</label>
+          <textarea id="manualTakeaways" class="sidebar-input" rows="2" placeholder="Measure memory bandwidth before scaling compute."></textarea>
+        </div>
+
+        <div class="form-field">
+          <label for="manualBadge">Closing Takeaway Line</label>
+          <input type="text" id="manualBadge" class="sidebar-input" placeholder="One concise engineering rule of thumb." />
+        </div>
+
+        <div class="manual-article-actions">
+          <button type="submit" class="btn-secondary">Save as Draft &amp; Preview</button>
+          <button type="button" class="btn-primary manual-publish-btn" onclick="submitManualArticle(true)">Save &amp; Publish...</button>
+        </div>
+      </form>
+    </div>
+  </div>
 
   <!-- Publish Draft Modal Dialog -->
   <div id="publishModal" class="modal-backdrop" style="display:none" role="dialog" aria-modal="true" aria-labelledby="publishModalTitle">
