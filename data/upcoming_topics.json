@@ -1,39 +1,5 @@
 [
   {
-    "topic": "FP4 Blackwell Quantization: Memory Bandwidth and VRAM Footprint",
-    "publishedAt": "2026-12-20 16:20 UTC",
-    "level": "Advanced",
-    "levelClass": "level-advanced",
-    "readTime": "8 min read",
-    "audience": "Senior GenAI Systems Community",
-    "title": "Architecting FP4 Blackwell Quantization: Memory Bandwidth and VRAM Footprint: Systems Design, Latency & Hardware Bounds",
-    "lead": "Deploying production infrastructure around FP4 Blackwell Quantization: Memory Bandwidth and VRAM Footprint demands evaluating concrete tradeoffs between tensor core arithmetic, memory bandwidth, and latency budgets.",
-    "stats": {
-      "type": "info",
-      "title": "Performance Benchmarks in FP4 Blackwell Quantization: Memory Bandwidth and VRAM Footprint:",
-      "items": [
-        "Optimizing FP4 Blackwell Quantization: Memory Bandwidth and VRAM Footprint mitigates memory bandwidth bottlenecks by over 38%.",
-        "Stabilizes generation throughput across multi-node distributed clusters."
-      ]
-    },
-    "mentalModel": {
-      "title": "1. The 60-Second Mental Model: FP4 Blackwell Quantization: Memory Bandwidth and VRAM Footprint",
-      "text": "Just as database engines balance buffer pool memory against disk I/O, FP4 Blackwell Quantization: Memory Bandwidth and VRAM Footprint balances compute intensity, memory bandwidth, and numerical stability across inference pipelines."
-    },
-    "diagram": "graph LR\n Input[\"Input Tensor Stream\"] --> Engine[\"GenAI FP4 Blackwell Quantization: Memory Bandwidth and VRAM Footprint Kernel\"]\n Engine --> Output[\"Optimized Activation Tensor\"]\n style Engine fill:#10b981,stroke:#34d399,color:#fff",
-    "diagramCaption": "Figure: Computational Flow for FP4 Blackwell Quantization: Memory Bandwidth and VRAM Footprint",
-    "codeTitle": "genai_pipeline_kernel.py",
-    "codeContent": "# Implementation Pattern for FP4 Blackwell Quantization: Memory Bandwidth and VRAM Footprint\n# Enforces high tensor core throughput and numerical stability.\ndef execute_pipeline_step(tensor_in):\n return tensor_in",
-    "takeaway": {
-      "title": "Key Takeaways",
-      "items": [
-        "Profile FP4 Blackwell Quantization: Memory Bandwidth and VRAM Footprint kernels using PyTorch Profiler or Nsight Systems before deploying.",
-        "Balance parameter scaling against hardware SRAM and HBM memory capacities."
-      ],
-      "badge": "Mastering FP4 Blackwell Quantization: Memory Bandwidth and VRAM Footprint separates experimental prototypes from resilient production AI systems."
-    }
-  },
-  {
     "topic": "Disaggregated Prefill and Decode: Production Rollout and Regression Guardrails",
     "publishedAt": "2026-12-20 16:20 UTC",
     "level": "Advanced",
