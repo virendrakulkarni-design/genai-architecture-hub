@@ -1,39 +1,5 @@
 [
   {
-    "topic": "Chunked Prefill Scheduling: Throughput Scaling Under Burst Traffic",
-    "publishedAt": "2026-12-20 16:20 UTC",
-    "level": "Medium",
-    "levelClass": "level-medium",
-    "readTime": "8 min read",
-    "audience": "Senior GenAI Systems Community",
-    "title": "Architecting Chunked Prefill Scheduling: Throughput Scaling Under Burst Traffic: Systems Design, Latency & Hardware Bounds",
-    "lead": "Deploying production infrastructure around Chunked Prefill Scheduling: Throughput Scaling Under Burst Traffic demands evaluating concrete tradeoffs between tensor core arithmetic, memory bandwidth, and latency budgets.",
-    "stats": {
-      "type": "info",
-      "title": "Performance Benchmarks in Chunked Prefill Scheduling: Throughput Scaling Under Burst Traffic:",
-      "items": [
-        "Optimizing Chunked Prefill Scheduling: Throughput Scaling Under Burst Traffic mitigates memory bandwidth bottlenecks by over 38%.",
-        "Stabilizes generation throughput across multi-node distributed clusters."
-      ]
-    },
-    "mentalModel": {
-      "title": "1. The 60-Second Mental Model: Chunked Prefill Scheduling: Throughput Scaling Under Burst Traffic",
-      "text": "Just as database engines balance buffer pool memory against disk I/O, Chunked Prefill Scheduling: Throughput Scaling Under Burst Traffic balances compute intensity, memory bandwidth, and numerical stability across inference pipelines."
-    },
-    "diagram": "graph LR\n Input[\"Input Tensor Stream\"] --> Engine[\"GenAI Chunked Prefill Scheduling: Throughput Scaling Under Burst Traffic Kernel\"]\n Engine --> Output[\"Optimized Activation Tensor\"]\n style Engine fill:#10b981,stroke:#34d399,color:#fff",
-    "diagramCaption": "Figure: Computational Flow for Chunked Prefill Scheduling: Throughput Scaling Under Burst Traffic",
-    "codeTitle": "genai_pipeline_kernel.py",
-    "codeContent": "# Implementation Pattern for Chunked Prefill Scheduling: Throughput Scaling Under Burst Traffic\n# Enforces high tensor core throughput and numerical stability.\ndef execute_pipeline_step(tensor_in):\n return tensor_in",
-    "takeaway": {
-      "title": "Key Takeaways",
-      "items": [
-        "Profile Chunked Prefill Scheduling: Throughput Scaling Under Burst Traffic kernels using PyTorch Profiler or Nsight Systems before deploying.",
-        "Balance parameter scaling against hardware SRAM and HBM memory capacities."
-      ],
-      "badge": "Mastering Chunked Prefill Scheduling: Throughput Scaling Under Burst Traffic separates experimental prototypes from resilient production AI systems."
-    }
-  },
-  {
     "topic": "Semantic Cache Invalidation: Numerical Stability and Quality Tradeoffs",
     "publishedAt": "2026-12-20 16:20 UTC",
     "level": "Easy",
