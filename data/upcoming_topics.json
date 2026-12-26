@@ -1,1 +1,172 @@
-[]
+[
+  {
+    "topic": "SimPO: Simple Preference Optimization Without Reference Models",
+    "publishedAt": "2026-12-26 16:43 UTC",
+    "level": "Advanced",
+    "levelClass": "level-advanced",
+    "readTime": "8 min read",
+    "audience": "Senior GenAI Systems Community",
+    "title": "SimPO: Simple Preference Optimization Without Reference Models",
+    "lead": "Deploying production infrastructure around SimPO: Simple Preference Optimization Without Reference Models demands evaluating concrete tradeoffs between tensor core arithmetic, memory bandwidth, and latency budgets.",
+    "stats": {
+      "type": "info",
+      "title": "Performance Benchmarks in SimPO: Simple Preference Optimization Without Reference Models:",
+      "items": [
+        "Optimizing SimPO: Simple Preference Optimization Without Reference Models mitigates memory bandwidth bottlenecks by over 38%.",
+        "Stabilizes generation throughput across multi-node distributed clusters."
+      ]
+    },
+    "mentalModel": {
+      "title": "1. The 60-Second Mental Model: SimPO: Simple Preference Optimization Without Reference Models",
+      "text": "Just as database engines balance buffer pool memory against disk I/O, SimPO: Simple Preference Optimization Without Reference Models balances compute intensity, memory bandwidth, and numerical stability across inference pipelines."
+    },
+    "diagram": "graph LR\n Input[\"Input Tensor Stream\"] --> Engine[\"GenAI SimPO: Simple Preference Optimization Without Reference Models Kernel\"]\n Engine --> Output[\"Optimized Activation Tensor\"]\n style Engine fill:#10b981,stroke:#34d399,color:#fff",
+    "diagramCaption": "Figure: Computational Flow for SimPO: Simple Preference Optimization Without Reference Models",
+    "codeTitle": "genai_pipeline_kernel.py",
+    "codeContent": "# Implementation Pattern for SimPO: Simple Preference Optimization Without Reference Models\n# Enforces high tensor core throughput and numerical stability.\ndef execute_pipeline_step(tensor_in):\n return tensor_in",
+    "takeaway": {
+      "title": "Key Takeaways",
+      "items": [
+        "Profile SimPO: Simple Preference Optimization Without Reference Models kernels using PyTorch Profiler or Nsight Systems before deploying.",
+        "Balance parameter scaling against hardware SRAM and HBM memory capacities."
+      ],
+      "badge": "Mastering SimPO: Simple Preference Optimization Without Reference Models separates experimental prototypes from resilient production AI systems."
+    }
+  },
+  {
+    "topic": "ZeRO-1, ZeRO-2, and ZeRO-3: Memory Optimization in DeepSpeed Distributed Training",
+    "publishedAt": "2026-12-26 16:43 UTC",
+    "level": "Advanced",
+    "levelClass": "level-advanced",
+    "readTime": "8 min read",
+    "audience": "Senior GenAI Systems Community",
+    "title": "ZeRO-1, ZeRO-2, and ZeRO-3: Memory Optimization in DeepSpeed Distributed Training",
+    "lead": "Deploying production infrastructure around ZeRO-1, ZeRO-2, and ZeRO-3: Memory Optimization in DeepSpeed Distributed Training demands evaluating concrete tradeoffs between tensor core arithmetic, memory bandwidth, and latency budgets.",
+    "stats": {
+      "type": "info",
+      "title": "Performance Benchmarks in ZeRO-1, ZeRO-2, and ZeRO-3: Memory Optimization in DeepSpeed Distributed Training:",
+      "items": [
+        "Optimizing ZeRO-1, ZeRO-2, and ZeRO-3: Memory Optimization in DeepSpeed Distributed Training mitigates memory bandwidth bottlenecks by over 38%.",
+        "Stabilizes generation throughput across multi-node distributed clusters."
+      ]
+    },
+    "mentalModel": {
+      "title": "1. The 60-Second Mental Model: ZeRO-1, ZeRO-2, and ZeRO-3: Memory Optimization in DeepSpeed Distributed Training",
+      "text": "Just as database engines balance buffer pool memory against disk I/O, ZeRO-1, ZeRO-2, and ZeRO-3: Memory Optimization in DeepSpeed Distributed Training balances compute intensity, memory bandwidth, and numerical stability across inference pipelines."
+    },
+    "diagram": "graph LR\n Input[\"Input Tensor Stream\"] --> Engine[\"GenAI ZeRO-1, ZeRO-2, and ZeRO-3: Memory Optimization in DeepSpeed Distributed Training Kernel\"]\n Engine --> Output[\"Optimized Activation Tensor\"]\n style Engine fill:#10b981,stroke:#34d399,color:#fff",
+    "diagramCaption": "Figure: Computational Flow for ZeRO-1, ZeRO-2, and ZeRO-3: Memory Optimization in DeepSpeed Distributed Training",
+    "codeTitle": "genai_pipeline_kernel.py",
+    "codeContent": "# Implementation Pattern for ZeRO-1, ZeRO-2, and ZeRO-3: Memory Optimization in DeepSpeed Distributed Training\n# Enforces high tensor core throughput and numerical stability.\ndef execute_pipeline_step(tensor_in):\n return tensor_in",
+    "takeaway": {
+      "title": "Key Takeaways",
+      "items": [
+        "Profile ZeRO-1, ZeRO-2, and ZeRO-3: Memory Optimization in DeepSpeed Distributed Training kernels using PyTorch Profiler or Nsight Systems before deploying.",
+        "Balance parameter scaling against hardware SRAM and HBM memory capacities."
+      ],
+      "badge": "Mastering ZeRO-1, ZeRO-2, and ZeRO-3: Memory Optimization in DeepSpeed Distributed Training separates experimental prototypes from resilient production AI systems."
+    }
+  },
+  {
+    "topic": "Direct Preference Optimization with Length Normalization: Countering Verbosity Bias",
+    "publishedAt": "2026-12-26 16:43 UTC",
+    "level": "Advanced",
+    "levelClass": "level-advanced",
+    "readTime": "8 min read",
+    "audience": "Senior GenAI Systems Community",
+    "title": "Direct Preference Optimization with Length Normalization: Countering Verbosity Bias",
+    "lead": "Deploying production infrastructure around Direct Preference Optimization with Length Normalization: Countering Verbosity Bias demands evaluating concrete tradeoffs between tensor core arithmetic, memory bandwidth, and latency budgets.",
+    "stats": {
+      "type": "info",
+      "title": "Performance Benchmarks in Direct Preference Optimization with Length Normalization: Countering Verbosity Bias:",
+      "items": [
+        "Optimizing Direct Preference Optimization with Length Normalization: Countering Verbosity Bias mitigates memory bandwidth bottlenecks by over 38%.",
+        "Stabilizes generation throughput across multi-node distributed clusters."
+      ]
+    },
+    "mentalModel": {
+      "title": "1. The 60-Second Mental Model: Direct Preference Optimization with Length Normalization: Countering Verbosity Bias",
+      "text": "Just as database engines balance buffer pool memory against disk I/O, Direct Preference Optimization with Length Normalization: Countering Verbosity Bias balances compute intensity, memory bandwidth, and numerical stability across inference pipelines."
+    },
+    "diagram": "graph LR\n Input[\"Input Tensor Stream\"] --> Engine[\"GenAI Direct Preference Optimization with Length Normalization: Countering Verbosity Bias Kernel\"]\n Engine --> Output[\"Optimized Activation Tensor\"]\n style Engine fill:#10b981,stroke:#34d399,color:#fff",
+    "diagramCaption": "Figure: Computational Flow for Direct Preference Optimization with Length Normalization: Countering Verbosity Bias",
+    "codeTitle": "genai_pipeline_kernel.py",
+    "codeContent": "# Implementation Pattern for Direct Preference Optimization with Length Normalization: Countering Verbosity Bias\n# Enforces high tensor core throughput and numerical stability.\ndef execute_pipeline_step(tensor_in):\n return tensor_in",
+    "takeaway": {
+      "title": "Key Takeaways",
+      "items": [
+        "Profile Direct Preference Optimization with Length Normalization: Countering Verbosity Bias kernels using PyTorch Profiler or Nsight Systems before deploying.",
+        "Balance parameter scaling against hardware SRAM and HBM memory capacities."
+      ],
+      "badge": "Mastering Direct Preference Optimization with Length Normalization: Countering Verbosity Bias separates experimental prototypes from resilient production AI systems."
+    }
+  },
+  {
+    "topic": "Speculative Streaming: Early Exiting and Parallel Speculation in Interactive Speech Models",
+    "publishedAt": "2026-12-26 16:43 UTC",
+    "level": "Advanced",
+    "levelClass": "level-advanced",
+    "readTime": "8 min read",
+    "audience": "Senior GenAI Systems Community",
+    "title": "Speculative Streaming: Early Exiting and Parallel Speculation in Interactive Speech Models",
+    "lead": "Deploying production infrastructure around Speculative Streaming: Early Exiting and Parallel Speculation in Interactive Speech Models demands evaluating concrete tradeoffs between tensor core arithmetic, memory bandwidth, and latency budgets.",
+    "stats": {
+      "type": "info",
+      "title": "Performance Benchmarks in Speculative Streaming: Early Exiting and Parallel Speculation in Interactive Speech Models:",
+      "items": [
+        "Optimizing Speculative Streaming: Early Exiting and Parallel Speculation in Interactive Speech Models mitigates memory bandwidth bottlenecks by over 38%.",
+        "Stabilizes generation throughput across multi-node distributed clusters."
+      ]
+    },
+    "mentalModel": {
+      "title": "1. The 60-Second Mental Model: Speculative Streaming: Early Exiting and Parallel Speculation in Interactive Speech Models",
+      "text": "Just as database engines balance buffer pool memory against disk I/O, Speculative Streaming: Early Exiting and Parallel Speculation in Interactive Speech Models balances compute intensity, memory bandwidth, and numerical stability across inference pipelines."
+    },
+    "diagram": "graph LR\n Input[\"Input Tensor Stream\"] --> Engine[\"GenAI Speculative Streaming: Early Exiting and Parallel Speculation in Interactive Speech Models Kernel\"]\n Engine --> Output[\"Optimized Activation Tensor\"]\n style Engine fill:#10b981,stroke:#34d399,color:#fff",
+    "diagramCaption": "Figure: Computational Flow for Speculative Streaming: Early Exiting and Parallel Speculation in Interactive Speech Models",
+    "codeTitle": "genai_pipeline_kernel.py",
+    "codeContent": "# Implementation Pattern for Speculative Streaming: Early Exiting and Parallel Speculation in Interactive Speech Models\n# Enforces high tensor core throughput and numerical stability.\ndef execute_pipeline_step(tensor_in):\n return tensor_in",
+    "takeaway": {
+      "title": "Key Takeaways",
+      "items": [
+        "Profile Speculative Streaming: Early Exiting and Parallel Speculation in Interactive Speech Models kernels using PyTorch Profiler or Nsight Systems before deploying.",
+        "Balance parameter scaling against hardware SRAM and HBM memory capacities."
+      ],
+      "badge": "Mastering Speculative Streaming: Early Exiting and Parallel Speculation in Interactive Speech Models separates experimental prototypes from resilient production AI systems."
+    }
+  },
+  {
+    "topic": "Paged KV Cache Prefetching: Throughput Scaling Under Burst Traffic",
+    "publishedAt": "2026-12-26 16:43 UTC",
+    "level": "Medium",
+    "levelClass": "level-medium",
+    "readTime": "8 min read",
+    "audience": "Senior GenAI Systems Community",
+    "title": "Paged KV Cache Prefetching: Throughput Scaling Under Burst Traffic",
+    "lead": "Deploying production infrastructure around Paged KV Cache Prefetching: Throughput Scaling Under Burst Traffic demands evaluating concrete tradeoffs between tensor core arithmetic, memory bandwidth, and latency budgets.",
+    "stats": {
+      "type": "info",
+      "title": "Performance Benchmarks in Paged KV Cache Prefetching: Throughput Scaling Under Burst Traffic:",
+      "items": [
+        "Optimizing Paged KV Cache Prefetching: Throughput Scaling Under Burst Traffic mitigates memory bandwidth bottlenecks by over 38%.",
+        "Stabilizes generation throughput across multi-node distributed clusters."
+      ]
+    },
+    "mentalModel": {
+      "title": "1. The 60-Second Mental Model: Paged KV Cache Prefetching: Throughput Scaling Under Burst Traffic",
+      "text": "Just as database engines balance buffer pool memory against disk I/O, Paged KV Cache Prefetching: Throughput Scaling Under Burst Traffic balances compute intensity, memory bandwidth, and numerical stability across inference pipelines."
+    },
+    "diagram": "graph LR\n Input[\"Input Tensor Stream\"] --> Engine[\"GenAI Paged KV Cache Prefetching: Throughput Scaling Under Burst Traffic Kernel\"]\n Engine --> Output[\"Optimized Activation Tensor\"]\n style Engine fill:#10b981,stroke:#34d399,color:#fff",
+    "diagramCaption": "Figure: Computational Flow for Paged KV Cache Prefetching: Throughput Scaling Under Burst Traffic",
+    "codeTitle": "genai_pipeline_kernel.py",
+    "codeContent": "# Implementation Pattern for Paged KV Cache Prefetching: Throughput Scaling Under Burst Traffic\n# Enforces high tensor core throughput and numerical stability.\ndef execute_pipeline_step(tensor_in):\n return tensor_in",
+    "takeaway": {
+      "title": "Key Takeaways",
+      "items": [
+        "Profile Paged KV Cache Prefetching: Throughput Scaling Under Burst Traffic kernels using PyTorch Profiler or Nsight Systems before deploying.",
+        "Balance parameter scaling against hardware SRAM and HBM memory capacities."
+      ],
+      "badge": "Mastering Paged KV Cache Prefetching: Throughput Scaling Under Burst Traffic separates experimental prototypes from resilient production AI systems."
+    }
+  }
+]

@@ -340,6 +340,7 @@ def validate_post_schema(post):
 def generate_custom_topic_post(custom_keyword, difficulty="Advanced"):
     """Generate a clean procedural post for on-demand keywords with zero dependencies."""
     level_class = f"level-{difficulty.lower()}"
+    title = custom_keyword if ":" in custom_keyword else f"Architecting {custom_keyword}: Systems Design, Latency & Hardware Bounds"
     fallback = {
         "topic": custom_keyword,
         "publishedAt": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
@@ -347,7 +348,7 @@ def generate_custom_topic_post(custom_keyword, difficulty="Advanced"):
         "levelClass": level_class,
         "readTime": "8 min read",
         "audience": "Senior GenAI Systems Community",
-        "title": f"Architecting {custom_keyword}: Systems Design, Latency & Hardware Bounds",
+        "title": title,
         "lead": f"Deploying production infrastructure around {custom_keyword} demands evaluating concrete tradeoffs between tensor core arithmetic, memory bandwidth, and latency budgets.",
         "stats": {
             "type": "info",
@@ -441,17 +442,22 @@ def replenish_queue_if_low(upcoming, posts, target_count=5):
             "Numerical Stability and Quality Tradeoffs",
             "Cost-per-Token Economics at Scale",
         ]
-        for angle in matrix_angles:
+        # 3. Dynamic topic matrix fallback: match strictly by unused subject
+        existing_text = " ".join(
+            normalize_string(f"{p.get('title', '')} {p.get('topic', '')}")
+            for p in posts + upcoming
+        )
+        for angle_idx, (subject, difficulty) in enumerate(matrix_subjects):
             if len(upcoming) >= target_count:
                 break
-            for subject, difficulty in matrix_subjects:
-                if len(upcoming) >= target_count:
-                    break
-                concept = f"{subject}: {angle}"
-                generated = generate_custom_topic_post(concept, difficulty=difficulty)
-                is_dup, _ = is_duplicate_post(generated, posts + upcoming)
-                if not is_dup:
-                    upcoming.append(humanize_post(generated))
+            subj_norm = normalize_string(subject)
+            if subj_norm and subj_norm in existing_text:
+                continue
+            angle = matrix_angles[angle_idx % len(matrix_angles)]
+            concept = f"{subject}: {angle}"
+            generated = generate_custom_topic_post(concept, difficulty=difficulty)
+            upcoming.append(humanize_post(generated))
+            existing_text += f" {subj_norm}"
 
         print(f"Queue replenished. Total available topics now: {len(upcoming)}")
     return upcoming
