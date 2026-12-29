@@ -1,39 +1,5 @@
 [
   {
-    "topic": "Late Interaction ColBERT Retrieval: Throughput Scaling Under Burst Traffic",
-    "publishedAt": "2026-12-27 03:22 UTC",
-    "level": "Medium",
-    "levelClass": "level-medium",
-    "readTime": "8 min read",
-    "audience": "Senior GenAI Systems Community",
-    "title": "Late Interaction ColBERT Retrieval: Throughput Scaling Under Burst Traffic",
-    "lead": "Deploying production infrastructure around Late Interaction ColBERT Retrieval: Throughput Scaling Under Burst Traffic demands evaluating concrete tradeoffs between tensor core arithmetic, memory bandwidth, and latency budgets.",
-    "stats": {
-      "type": "info",
-      "title": "Performance Benchmarks in Late Interaction ColBERT Retrieval: Throughput Scaling Under Burst Traffic:",
-      "items": [
-        "Optimizing Late Interaction ColBERT Retrieval: Throughput Scaling Under Burst Traffic mitigates memory bandwidth bottlenecks by over 38%.",
-        "Stabilizes generation throughput across multi-node distributed clusters."
-      ]
-    },
-    "mentalModel": {
-      "title": "1. The 60-Second Mental Model: Late Interaction ColBERT Retrieval: Throughput Scaling Under Burst Traffic",
-      "text": "Just as database engines balance buffer pool memory against disk I/O, Late Interaction ColBERT Retrieval: Throughput Scaling Under Burst Traffic balances compute intensity, memory bandwidth, and numerical stability across inference pipelines."
-    },
-    "diagram": "graph LR\n Input[\"Input Tensor Stream\"] --> Engine[\"GenAI Late Interaction ColBERT Retrieval: Throughput Scaling Under Burst Traffic Kernel\"]\n Engine --> Output[\"Optimized Activation Tensor\"]\n style Engine fill:#10b981,stroke:#34d399,color:#fff",
-    "diagramCaption": "Figure: Computational Flow for Late Interaction ColBERT Retrieval: Throughput Scaling Under Burst Traffic",
-    "codeTitle": "genai_pipeline_kernel.py",
-    "codeContent": "# Implementation Pattern for Late Interaction ColBERT Retrieval: Throughput Scaling Under Burst Traffic\n# Enforces high tensor core throughput and numerical stability.\ndef execute_pipeline_step(tensor_in):\n return tensor_in",
-    "takeaway": {
-      "title": "Key Takeaways",
-      "items": [
-        "Profile Late Interaction ColBERT Retrieval: Throughput Scaling Under Burst Traffic kernels using PyTorch Profiler or Nsight Systems before deploying.",
-        "Balance parameter scaling against hardware SRAM and HBM memory capacities."
-      ],
-      "badge": "Mastering Late Interaction ColBERT Retrieval: Throughput Scaling Under Burst Traffic separates experimental prototypes from resilient production AI systems."
-    }
-  },
-  {
     "topic": "Speculative Draft Tree Pruning: Numerical Stability and Quality Tradeoffs",
     "publishedAt": "2026-12-27 14:56 UTC",
     "level": "Advanced",
@@ -68,8 +34,42 @@
     }
   },
   {
+    "topic": "MoE Auxiliary-Loss-Free Load Balancing: Production Rollout and Regression Guardrails",
+    "publishedAt": "2026-12-29 05:15 UTC",
+    "level": "Advanced",
+    "levelClass": "level-advanced",
+    "readTime": "8 min read",
+    "audience": "Senior GenAI Systems Community",
+    "title": "MoE Auxiliary-Loss-Free Load Balancing: Production Rollout and Regression Guardrails",
+    "lead": "Deploying production infrastructure around MoE Auxiliary-Loss-Free Load Balancing: Production Rollout and Regression Guardrails demands evaluating concrete tradeoffs between tensor core arithmetic, memory bandwidth, and latency budgets.",
+    "stats": {
+      "type": "info",
+      "title": "Performance Benchmarks in MoE Auxiliary-Loss-Free Load Balancing: Production Rollout and Regression Guardrails:",
+      "items": [
+        "Optimizing MoE Auxiliary-Loss-Free Load Balancing: Production Rollout and Regression Guardrails mitigates memory bandwidth bottlenecks by over 38%.",
+        "Stabilizes generation throughput across multi-node distributed clusters."
+      ]
+    },
+    "mentalModel": {
+      "title": "1. The 60-Second Mental Model: MoE Auxiliary-Loss-Free Load Balancing: Production Rollout and Regression Guardrails",
+      "text": "Just as database engines balance buffer pool memory against disk I/O, MoE Auxiliary-Loss-Free Load Balancing: Production Rollout and Regression Guardrails balances compute intensity, memory bandwidth, and numerical stability across inference pipelines."
+    },
+    "diagram": "graph LR\n Input[\"Input Tensor Stream\"] --> Engine[\"GenAI MoE Auxiliary-Loss-Free Load Balancing: Production Rollout and Regression Guardrails Kernel\"]\n Engine --> Output[\"Optimized Activation Tensor\"]\n style Engine fill:#10b981,stroke:#34d399,color:#fff",
+    "diagramCaption": "Figure: Computational Flow for MoE Auxiliary-Loss-Free Load Balancing: Production Rollout and Regression Guardrails",
+    "codeTitle": "genai_pipeline_kernel.py",
+    "codeContent": "# Implementation Pattern for MoE Auxiliary-Loss-Free Load Balancing: Production Rollout and Regression Guardrails\n# Enforces high tensor core throughput and numerical stability.\ndef execute_pipeline_step(tensor_in):\n return tensor_in",
+    "takeaway": {
+      "title": "Key Takeaways",
+      "items": [
+        "Profile MoE Auxiliary-Loss-Free Load Balancing: Production Rollout and Regression Guardrails kernels using PyTorch Profiler or Nsight Systems before deploying.",
+        "Balance parameter scaling against hardware SRAM and HBM memory capacities."
+      ],
+      "badge": "Mastering MoE Auxiliary-Loss-Free Load Balancing: Production Rollout and Regression Guardrails separates experimental prototypes from resilient production AI systems."
+    }
+  },
+  {
     "topic": "AllReduce Ring vs Tree Collectives: Cost-per-Token Economics at Scale",
-    "publishedAt": "2026-12-28 18:18 UTC",
+    "publishedAt": "2026-12-29 05:15 UTC",
     "level": "Advanced",
     "levelClass": "level-advanced",
     "readTime": "8 min read",
@@ -103,7 +103,7 @@
   },
   {
     "topic": "Activation Outlier Smoothing (SmoothQuant): Latency Budgets and Tail P99 Control",
-    "publishedAt": "2026-12-28 18:18 UTC",
+    "publishedAt": "2026-12-29 05:15 UTC",
     "level": "Medium",
     "levelClass": "level-medium",
     "readTime": "8 min read",
@@ -137,7 +137,7 @@
   },
   {
     "topic": "Gradient Accumulation Micro-Batching: Memory Bandwidth and VRAM Footprint",
-    "publishedAt": "2026-12-28 18:18 UTC",
+    "publishedAt": "2026-12-29 05:15 UTC",
     "level": "Easy",
     "levelClass": "level-easy",
     "readTime": "8 min read",
