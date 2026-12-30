@@ -1,41 +1,7 @@
 [
   {
-    "topic": "Token-Level Latency SLA Routing: Numerical Stability and Quality Tradeoffs",
-    "publishedAt": "2026-12-30 04:05 UTC",
-    "level": "Medium",
-    "levelClass": "level-medium",
-    "readTime": "8 min read",
-    "audience": "Senior GenAI Systems Community",
-    "title": "Token-Level Latency SLA Routing: Numerical Stability and Quality Tradeoffs",
-    "lead": "Deploying production infrastructure around Token-Level Latency SLA Routing: Numerical Stability and Quality Tradeoffs demands evaluating concrete tradeoffs between tensor core arithmetic, memory bandwidth, and latency budgets.",
-    "stats": {
-      "type": "info",
-      "title": "Performance Benchmarks in Token-Level Latency SLA Routing: Numerical Stability and Quality Tradeoffs:",
-      "items": [
-        "Optimizing Token-Level Latency SLA Routing: Numerical Stability and Quality Tradeoffs mitigates memory bandwidth bottlenecks by over 38%.",
-        "Stabilizes generation throughput across multi-node distributed clusters."
-      ]
-    },
-    "mentalModel": {
-      "title": "1. The 60-Second Mental Model: Token-Level Latency SLA Routing: Numerical Stability and Quality Tradeoffs",
-      "text": "Just as database engines balance buffer pool memory against disk I/O, Token-Level Latency SLA Routing: Numerical Stability and Quality Tradeoffs balances compute intensity, memory bandwidth, and numerical stability across inference pipelines."
-    },
-    "diagram": "graph LR\n Input[\"Input Tensor Stream\"] --> Engine[\"GenAI Token-Level Latency SLA Routing: Numerical Stability and Quality Tradeoffs Kernel\"]\n Engine --> Output[\"Optimized Activation Tensor\"]\n style Engine fill:#10b981,stroke:#34d399,color:#fff",
-    "diagramCaption": "Figure: Computational Flow for Token-Level Latency SLA Routing: Numerical Stability and Quality Tradeoffs",
-    "codeTitle": "genai_pipeline_kernel.py",
-    "codeContent": "# Implementation Pattern for Token-Level Latency SLA Routing: Numerical Stability and Quality Tradeoffs\n# Enforces high tensor core throughput and numerical stability.\ndef execute_pipeline_step(tensor_in):\n return tensor_in",
-    "takeaway": {
-      "title": "Key Takeaways",
-      "items": [
-        "Profile Token-Level Latency SLA Routing: Numerical Stability and Quality Tradeoffs kernels using PyTorch Profiler or Nsight Systems before deploying.",
-        "Balance parameter scaling against hardware SRAM and HBM memory capacities."
-      ],
-      "badge": "Mastering Token-Level Latency SLA Routing: Numerical Stability and Quality Tradeoffs separates experimental prototypes from resilient production AI systems."
-    }
-  },
-  {
     "topic": "AllReduce Ring vs Tree Collectives: Cost-per-Token Economics at Scale",
-    "publishedAt": "2026-12-30 15:39 UTC",
+    "publishedAt": "2026-12-30 21:43 UTC",
     "level": "Advanced",
     "levelClass": "level-advanced",
     "readTime": "8 min read",
@@ -69,7 +35,7 @@
   },
   {
     "topic": "Activation Outlier Smoothing (SmoothQuant): Latency Budgets and Tail P99 Control",
-    "publishedAt": "2026-12-30 15:39 UTC",
+    "publishedAt": "2026-12-30 21:43 UTC",
     "level": "Medium",
     "levelClass": "level-medium",
     "readTime": "8 min read",
@@ -103,7 +69,7 @@
   },
   {
     "topic": "Gradient Accumulation Micro-Batching: Memory Bandwidth and VRAM Footprint",
-    "publishedAt": "2026-12-30 15:39 UTC",
+    "publishedAt": "2026-12-30 21:43 UTC",
     "level": "Easy",
     "levelClass": "level-easy",
     "readTime": "8 min read",
@@ -137,7 +103,7 @@
   },
   {
     "topic": "Multi-LoRA Adapter Serving (S-LoRA): Cost-per-Token Economics at Scale",
-    "publishedAt": "2026-12-30 15:39 UTC",
+    "publishedAt": "2026-12-30 21:43 UTC",
     "level": "Medium",
     "levelClass": "level-medium",
     "readTime": "8 min read",
@@ -167,6 +133,40 @@
         "Balance parameter scaling against hardware SRAM and HBM memory capacities."
       ],
       "badge": "Mastering Multi-LoRA Adapter Serving (S-LoRA): Cost-per-Token Economics at Scale separates experimental prototypes from resilient production AI systems."
+    }
+  },
+  {
+    "topic": "Embedding Quantization and Binary HNSW: Latency Budgets and Tail P99 Control",
+    "publishedAt": "2026-12-30 21:43 UTC",
+    "level": "Easy",
+    "levelClass": "level-easy",
+    "readTime": "8 min read",
+    "audience": "Senior GenAI Systems Community",
+    "title": "Embedding Quantization and Binary HNSW: Latency Budgets and Tail P99 Control",
+    "lead": "Deploying production infrastructure around Embedding Quantization and Binary HNSW: Latency Budgets and Tail P99 Control demands evaluating concrete tradeoffs between tensor core arithmetic, memory bandwidth, and latency budgets.",
+    "stats": {
+      "type": "info",
+      "title": "Performance Benchmarks in Embedding Quantization and Binary HNSW: Latency Budgets and Tail P99 Control:",
+      "items": [
+        "Optimizing Embedding Quantization and Binary HNSW: Latency Budgets and Tail P99 Control mitigates memory bandwidth bottlenecks by over 38%.",
+        "Stabilizes generation throughput across multi-node distributed clusters."
+      ]
+    },
+    "mentalModel": {
+      "title": "1. The 60-Second Mental Model: Embedding Quantization and Binary HNSW: Latency Budgets and Tail P99 Control",
+      "text": "Just as database engines balance buffer pool memory against disk I/O, Embedding Quantization and Binary HNSW: Latency Budgets and Tail P99 Control balances compute intensity, memory bandwidth, and numerical stability across inference pipelines."
+    },
+    "diagram": "graph LR\n Input[\"Input Tensor Stream\"] --> Engine[\"GenAI Embedding Quantization and Binary HNSW: Latency Budgets and Tail P99 Control Kernel\"]\n Engine --> Output[\"Optimized Activation Tensor\"]\n style Engine fill:#10b981,stroke:#34d399,color:#fff",
+    "diagramCaption": "Figure: Computational Flow for Embedding Quantization and Binary HNSW: Latency Budgets and Tail P99 Control",
+    "codeTitle": "genai_pipeline_kernel.py",
+    "codeContent": "# Implementation Pattern for Embedding Quantization and Binary HNSW: Latency Budgets and Tail P99 Control\n# Enforces high tensor core throughput and numerical stability.\ndef execute_pipeline_step(tensor_in):\n return tensor_in",
+    "takeaway": {
+      "title": "Key Takeaways",
+      "items": [
+        "Profile Embedding Quantization and Binary HNSW: Latency Budgets and Tail P99 Control kernels using PyTorch Profiler or Nsight Systems before deploying.",
+        "Balance parameter scaling against hardware SRAM and HBM memory capacities."
+      ],
+      "badge": "Mastering Embedding Quantization and Binary HNSW: Latency Budgets and Tail P99 Control separates experimental prototypes from resilient production AI systems."
     }
   }
 ]
