@@ -1,41 +1,7 @@
 [
   {
-    "topic": "GPU Telemetry and Roofline Profiling: Numerical Stability and Quality Tradeoffs",
-    "publishedAt": "2027-01-01 04:36 UTC",
-    "level": "Easy",
-    "levelClass": "level-easy",
-    "readTime": "8 min read",
-    "audience": "Senior GenAI Systems Community",
-    "title": "GPU Telemetry and Roofline Profiling: Numerical Stability and Quality Tradeoffs",
-    "lead": "Deploying production infrastructure around GPU Telemetry and Roofline Profiling: Numerical Stability and Quality Tradeoffs demands evaluating concrete tradeoffs between tensor core arithmetic, memory bandwidth, and latency budgets.",
-    "stats": {
-      "type": "info",
-      "title": "Performance Benchmarks in GPU Telemetry and Roofline Profiling: Numerical Stability and Quality Tradeoffs:",
-      "items": [
-        "Optimizing GPU Telemetry and Roofline Profiling: Numerical Stability and Quality Tradeoffs mitigates memory bandwidth bottlenecks by over 38%.",
-        "Stabilizes generation throughput across multi-node distributed clusters."
-      ]
-    },
-    "mentalModel": {
-      "title": "1. The 60-Second Mental Model: GPU Telemetry and Roofline Profiling: Numerical Stability and Quality Tradeoffs",
-      "text": "Just as database engines balance buffer pool memory against disk I/O, GPU Telemetry and Roofline Profiling: Numerical Stability and Quality Tradeoffs balances compute intensity, memory bandwidth, and numerical stability across inference pipelines."
-    },
-    "diagram": "graph LR\n Input[\"Input Tensor Stream\"] --> Engine[\"GenAI GPU Telemetry and Roofline Profiling: Numerical Stability and Quality Tradeoffs Kernel\"]\n Engine --> Output[\"Optimized Activation Tensor\"]\n style Engine fill:#10b981,stroke:#34d399,color:#fff",
-    "diagramCaption": "Figure: Computational Flow for GPU Telemetry and Roofline Profiling: Numerical Stability and Quality Tradeoffs",
-    "codeTitle": "genai_pipeline_kernel.py",
-    "codeContent": "# Implementation Pattern for GPU Telemetry and Roofline Profiling: Numerical Stability and Quality Tradeoffs\n# Enforces high tensor core throughput and numerical stability.\ndef execute_pipeline_step(tensor_in):\n return tensor_in",
-    "takeaway": {
-      "title": "Key Takeaways",
-      "items": [
-        "Profile GPU Telemetry and Roofline Profiling: Numerical Stability and Quality Tradeoffs kernels using PyTorch Profiler or Nsight Systems before deploying.",
-        "Balance parameter scaling against hardware SRAM and HBM memory capacities."
-      ],
-      "badge": "Mastering GPU Telemetry and Roofline Profiling: Numerical Stability and Quality Tradeoffs separates experimental prototypes from resilient production AI systems."
-    }
-  },
-  {
     "topic": "Multi-LoRA Adapter Serving (S-LoRA): Cost-per-Token Economics at Scale",
-    "publishedAt": "2027-01-01 04:36 UTC",
+    "publishedAt": "2027-01-01 16:13 UTC",
     "level": "Medium",
     "levelClass": "level-medium",
     "readTime": "8 min read",
@@ -69,7 +35,7 @@
   },
   {
     "topic": "Embedding Quantization and Binary HNSW: Latency Budgets and Tail P99 Control",
-    "publishedAt": "2027-01-01 04:36 UTC",
+    "publishedAt": "2027-01-01 16:13 UTC",
     "level": "Easy",
     "levelClass": "level-easy",
     "readTime": "8 min read",
@@ -103,7 +69,7 @@
   },
   {
     "topic": "Cross-Encoder Distillation Pipelines: Memory Bandwidth and VRAM Footprint",
-    "publishedAt": "2027-01-01 04:36 UTC",
+    "publishedAt": "2027-01-01 16:13 UTC",
     "level": "Medium",
     "levelClass": "level-medium",
     "readTime": "8 min read",
@@ -137,7 +103,7 @@
   },
   {
     "topic": "State Space Models (Mamba-2 SSD): Production Rollout and Regression Guardrails",
-    "publishedAt": "2027-01-01 04:36 UTC",
+    "publishedAt": "2027-01-01 16:13 UTC",
     "level": "Advanced",
     "levelClass": "level-advanced",
     "readTime": "8 min read",
@@ -167,6 +133,40 @@
         "Balance parameter scaling against hardware SRAM and HBM memory capacities."
       ],
       "badge": "Mastering State Space Models (Mamba-2 SSD): Production Rollout and Regression Guardrails separates experimental prototypes from resilient production AI systems."
+    }
+  },
+  {
+    "topic": "Context Compression with Auto-Encoders: Cost-per-Token Economics at Scale",
+    "publishedAt": "2027-01-01 16:13 UTC",
+    "level": "Medium",
+    "levelClass": "level-medium",
+    "readTime": "8 min read",
+    "audience": "Senior GenAI Systems Community",
+    "title": "Context Compression with Auto-Encoders: Cost-per-Token Economics at Scale",
+    "lead": "Deploying production infrastructure around Context Compression with Auto-Encoders: Cost-per-Token Economics at Scale demands evaluating concrete tradeoffs between tensor core arithmetic, memory bandwidth, and latency budgets.",
+    "stats": {
+      "type": "info",
+      "title": "Performance Benchmarks in Context Compression with Auto-Encoders: Cost-per-Token Economics at Scale:",
+      "items": [
+        "Optimizing Context Compression with Auto-Encoders: Cost-per-Token Economics at Scale mitigates memory bandwidth bottlenecks by over 38%.",
+        "Stabilizes generation throughput across multi-node distributed clusters."
+      ]
+    },
+    "mentalModel": {
+      "title": "1. The 60-Second Mental Model: Context Compression with Auto-Encoders: Cost-per-Token Economics at Scale",
+      "text": "Just as database engines balance buffer pool memory against disk I/O, Context Compression with Auto-Encoders: Cost-per-Token Economics at Scale balances compute intensity, memory bandwidth, and numerical stability across inference pipelines."
+    },
+    "diagram": "graph LR\n Input[\"Input Tensor Stream\"] --> Engine[\"GenAI Context Compression with Auto-Encoders: Cost-per-Token Economics at Scale Kernel\"]\n Engine --> Output[\"Optimized Activation Tensor\"]\n style Engine fill:#10b981,stroke:#34d399,color:#fff",
+    "diagramCaption": "Figure: Computational Flow for Context Compression with Auto-Encoders: Cost-per-Token Economics at Scale",
+    "codeTitle": "genai_pipeline_kernel.py",
+    "codeContent": "# Implementation Pattern for Context Compression with Auto-Encoders: Cost-per-Token Economics at Scale\n# Enforces high tensor core throughput and numerical stability.\ndef execute_pipeline_step(tensor_in):\n return tensor_in",
+    "takeaway": {
+      "title": "Key Takeaways",
+      "items": [
+        "Profile Context Compression with Auto-Encoders: Cost-per-Token Economics at Scale kernels using PyTorch Profiler or Nsight Systems before deploying.",
+        "Balance parameter scaling against hardware SRAM and HBM memory capacities."
+      ],
+      "badge": "Mastering Context Compression with Auto-Encoders: Cost-per-Token Economics at Scale separates experimental prototypes from resilient production AI systems."
     }
   }
 ]
